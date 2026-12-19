@@ -41,7 +41,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
       lightGradientColor="rgba(15, 23, 42, 0.15)"
       spotlightSize={300}
       disableScale={true}
-      className="flex items-start overflow-hidden rounded-sm border border-gray-200/80 dark:border-gray-500/10 transition-all duration-300 ease-in-out hover:border-gray-900/30 dark:hover:border-gray-500/20 w-full cursor-pointer group"
+      className="overflow-hidden rounded-sm border border-gray-200/80 dark:border-gray-500/10 transition-all duration-300 ease-in-out hover:border-gray-900/30 dark:hover:border-gray-500/20 w-full cursor-pointer group"
     >
       <div className="flex sm:flex-row flex-col w-full">
         <div className="relative h-[240px] w-full sm:w-[40%] overflow-hidden">
