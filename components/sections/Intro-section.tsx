@@ -1,7 +1,5 @@
 import HeadingBadge from "@/components/heading-badge";
-import { Hand } from "lucide-react";
-
-const RESUME_FILENAME = "Tushar_Kumar_Resume.pdf";
+import { ArrowUpRight, Hand } from "lucide-react";
 
 
 export function IntroSection() {
@@ -24,26 +22,23 @@ export function IntroSection() {
           </h1>
 
           <p className="text-xl sm:text-2xl font-normal text-[#737373] dark:text-[#A1A1AA] max-w-2xl">
-            I build intelligent, AI-driven applications. My focus is on architecting robust solutions with{" "}
+            I&apos;m an AI Engineer at TransOrg Analytics. I build{" "}
             <span className="text-[#08090a] dark:text-slate-100 font-semibold">
-              Next.js, Firebase, and LangChain
-            </span>
-            , transforming complex problems into clean, efficient, and user-centric products.
+              LLM agents, voice AI and the evals
+            </span>{" "}
+            that keep them honest.
           </p>
 
         </article>
         <div className="mt-4">
           <a
-            href={`/${RESUME_FILENAME}`}
+            href="https://github.com/Tushar-exists"
             target="_blank"
             rel="noopener noreferrer"
-            download={RESUME_FILENAME}
             className="inline-flex items-center gap-2 px-6 py-2 bg-blue-500 hover:bg-blue-600 text-white font-semibold rounded-md shadow transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-blue-400"
           >
-            Resume
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2" className="inline-block">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4m-8 8h8" />
-            </svg>
+            See my work on GitHub
+            <ArrowUpRight size={18} />
           </a>
         </div>
       </div>

@@ -33,7 +33,7 @@ const socialLinks = [
     label: "GitHub",
   },
   {
-    href: "https://www.linkedin.com/in/tushar-kumar-bhushan-bb5381244/",
+    href: "https://www.linkedin.com/in/tusharkbhushan",
     icon: <FaLinkedin className="w-5 h-5" />,
     label: "LinkedIn",
   },

@@ -19,22 +19,22 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Tushar.dev", // Sets the browser tab title to "Tushar.dev"
   description:
-    "Portfolio of Tushar K Bhushan - Software Developer specializing in modern web technologies",
+    "Portfolio of Tushar K Bhushan - AI Engineer building LLM agents, voice AI and evals",
   keywords: [
     "Tushar Kumar",
     "Tushar",
     "Kumar",
     "Portfolio",
-    "Software Developer",
-    "Full Stack Developer",
-    "Frontend Developer",
-    "Backend Developer",
+    "AI Engineer",
+    "LLM Agents",
+    "Voice AI",
+    "LLM Evals",
     "Tushar.dev", // Added as a keyword
   ],
   openGraph: {
-    title: "Tushar K Bhushan- Full Stack Developer",
+    title: "Tushar K Bhushan - AI Engineer",
     description:
-      "Portfolio of Tushar Kumar Bhushan - Software Developer specializing in modern web technologies",
+      "Portfolio of Tushar Kumar Bhushan - AI Engineer building LLM agents, voice AI and evals",
     type: "website",
     url: "https://tushar.dev", // Assuming your domain will be tushar.dev
     siteName: "Tushar.dev", // Updated siteName
@@ -44,14 +44,14 @@ export const metadata: Metadata = {
         url: "https://tushar.dev/og-image.png", // Updated URL
         width: 1200,
         height: 630,
-        alt: "Tushar Kumar Bhushan - Full Stack Developer",
+        alt: "Tushar Kumar Bhushan - AI Engineer",
       },
     ],
   },
   twitter: {
-    title: "Tushar K Bhushan - Full Stack Developer",
+    title: "Tushar K Bhushan - AI Engineer",
     description:
-      "Portfolio of Tushar Kumar Bhushan - Software Developer specializing in modern web technologies",
+      "Portfolio of Tushar Kumar Bhushan - AI Engineer building LLM agents, voice AI and evals",
     card: "summary_large_image",
     site: "@TusharKumarBhushan",
     creator: "@TusharKumarBhushan",
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
         url: "https://tushar.dev/og-image.png", // Updated URL
         width: 1200,
         height: 630,
-        alt: "Tushar Kumar Bhushan - Full Stack Developer",
+        alt: "Tushar Kumar Bhushan - AI Engineer",
       },
     ],
   },

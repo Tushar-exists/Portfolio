@@ -1,7 +1,18 @@
 "use client";
 
 import HeadingBadge from "@/components/heading-badge";
-import { SiCplusplus, SiExpress, SiMongodb } from "react-icons/si";
+import {
+  SiCplusplus,
+  SiDocker,
+  SiExpress,
+  SiFastapi,
+  SiMongodb,
+  SiPostgresql,
+  SiPython,
+  SiPytorch,
+  SiRedis,
+  SiTypescript,
+} from "react-icons/si";
 import { IoLogoJavascript } from "react-icons/io";
 import {
   FaCss3,
@@ -29,6 +40,8 @@ const skillCategories: SkillCategory[] = [
   {
     name: "Languages",
     skills: [
+      { name: "Python", icon: <SiPython color="#3776AB" /> },
+      { name: "TypeScript", icon: <SiTypescript color="#3178C6" /> },
       { name: "C++", icon: <SiCplusplus color="#00599C" /> },
       { name: "JavaScript", icon: <IoLogoJavascript color="#F7DF1E" /> },
       { name: "HTML", icon: <FaHtml5 color="#E34F26" /> },
@@ -38,6 +51,8 @@ const skillCategories: SkillCategory[] = [
   {
     name: "Frameworks",
     skills: [
+      { name: "PyTorch", icon: <SiPytorch color="#EE4C2C" /> },
+      { name: "FastAPI", icon: <SiFastapi color="#009688" /> },
       { name: "React", icon: <FaReact color="#61DAFB" /> },
       { name: "Node.js", icon: <FaNodeJs color="#339933" /> },
       { name: "Express", icon: <SiExpress color="#ffffff" /> },
@@ -47,6 +62,7 @@ const skillCategories: SkillCategory[] = [
   {
     name: "Tools",
     skills: [
+      { name: "Docker", icon: <SiDocker color="#2496ED" /> },
       { name: "Git", icon: <FaGitAlt color="#F05032" /> },
       { name: "GitHub", icon: <FaGithub color="#ffffff" /> },
       { name: "VS Code", icon: <VscVscode color="#007ACC" /> },
@@ -54,7 +70,11 @@ const skillCategories: SkillCategory[] = [
   },
   {
     name: "Databases",
-    skills: [{ name: "MongoDB", icon: <SiMongodb color="#47A248" /> }],
+    skills: [
+      { name: "PostgreSQL", icon: <SiPostgresql color="#4169E1" /> },
+      { name: "Redis", icon: <SiRedis color="#DC382D" /> },
+      { name: "MongoDB", icon: <SiMongodb color="#47A248" /> },
+    ],
   },
 ];
 

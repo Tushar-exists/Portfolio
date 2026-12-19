@@ -18,12 +18,23 @@ type Experience = {
 
 const experiences: Experience[] = [
   {
+    company: "TransOrg Analytics",
+    position: "AI Engineer",
+    duration: "June 2026 - Present",
+    description: [
+      "Rebuilt a conversational BI agent as a plan-and-execute pipeline that makes 1 to 3 LLM calls per question, and raised it from 66 to 101 correct answers on a 101-question benchmark.",
+      "Built an audience agent that turns plain-English requests into customer segments. The LLM never writes SQL, and an eval harness gates every prompt change.",
+      "Built a real-time voice caller in English and Hindi that handles objections, refuses OTPs and hands over live to a person.",
+    ],
+    technologies: ["Python", "LangGraph", "OpenAI API", "FastAPI", "PostgreSQL"],
+  },
+  {
     company: "Perfectrans",
 
-    position: "Software Development Engineer",
+    position: "Software Development Engineer Intern",
     duration: "June 2025 - July 2025",
     description: [
-      "ADeveloped a Unified NLP Toolkit for Perfectrans, a suite of internal Generative AI applications.",
+      "Developed a Unified NLP Toolkit for Perfectrans, a suite of internal Generative AI applications.",
       "Automated and enhanced specific in-house tasks related to content analysis and translation support through custom NLP solutions.",
       "Applied state-of-the-art NLP techniques to build practical tools that improved internal workflow efficiency.",
 
@@ -34,7 +45,7 @@ const experiences: Experience[] = [
 ];
 
 export function ExperienceSection() {
-  const [expandedIndex, setExpandedIndex] = useState<number | null>(null);
+  const [expandedIndex, setExpandedIndex] = useState<number | null>(0);
 
   const toggleExpand = (index: number) => {
     setExpandedIndex(expandedIndex === index ? null : index);
