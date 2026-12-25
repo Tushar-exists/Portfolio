@@ -3,7 +3,7 @@
 import { Mail, MessageSquare } from "lucide-react";
 import HeadingBadge from "@/components/heading-badge";
 import { SpotlightCard } from "@/components/ui/spotlight-card";
-import { FaGithub, FaLinkedin, FaXTwitter } from "react-icons/fa6";
+import { FaGithub, FaLinkedin } from "react-icons/fa6";
 import { ModeToggle } from "@/components/mode-toggle";
 import React from "react";
 
@@ -22,11 +22,6 @@ function SocialIcon({ href, children }: { href: string; children: React.ReactNod
 }
 
 const socialLinks = [
-  {
-    href: "https://x.com/Tushar_existss",
-    icon: <FaXTwitter className="w-5 h-5" />,
-    label: "Twitter / X",
-  },
   {
     href: "https://github.com/Tushar-exists",
     icon: <FaGithub className="w-5 h-5" />,
