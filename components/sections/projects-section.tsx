@@ -33,15 +33,37 @@ const projects: Project[] = [
     id: "2",
     title: "Kavach",
     description:
-      "A guard that sits between an AI agent and its LLM. It hides personal data before the model sees it, blocks attacks in English, Hindi and Hinglish, and logs the rule behind every decision.",
+      "AI governance for code and production. Scan a GitHub repo against your policy, stop a risky release, and check every live request. Blocks 85% of unseen attacks in English, Hindi and Hinglish.",
     imageUrl: "/kavach.png",
     Image: "",
-    tags: ["Python", "FastAPI", "scikit-learn", "LLM security"],
-    link: "",
+    tags: ["Python", "FastAPI", "React", "Three.js", "LLM security"],
+    link: "https://tushar-exists.github.io/Kavach/",
     githubLink: "https://github.com/Tushar-exists/Kavach",
   },
   {
     id: "3",
+    title: "Anuman",
+    description:
+      "Forecasts Britain's electricity demand every morning, then scores itself against the grid operator. Data checks, drift monitoring and model promotion all run on their own.",
+    imageUrl: "/anuman.png",
+    Image: "",
+    tags: ["Python", "LightGBM", "MLOps", "GitHub Actions"],
+    link: "https://tushar-exists.github.io/Anuman/",
+    githubLink: "https://github.com/Tushar-exists/Anuman",
+  },
+  {
+    id: "4",
+    title: "Praman",
+    description:
+      "Question answering that highlights its proof, in English and Hindi, or says it can't answer. Combines word search, meaning search and reranking.",
+    imageUrl: "/praman.png",
+    Image: "",
+    tags: ["Python", "RAG", "PyTorch", "React", "Three.js"],
+    link: "https://tushar-exists.github.io/Praman/",
+    githubLink: "https://github.com/Tushar-exists/Praman",
+  },
+  {
+    id: "5",
     title: "FaffChat",
     description:
       "Real-time chat you can search by meaning. Messages become embeddings in Postgres, so a search finds the right one even when no words match.",
@@ -52,7 +74,7 @@ const projects: Project[] = [
     githubLink: "https://github.com/Tushar-exists/FaffChat",
   },
   {
-    id: "4",
+    id: "6",
     title: "Kuber",
     description:
       "A personal finance app that reads your receipts, watches your budget and emails you before you overspend.",
@@ -63,7 +85,7 @@ const projects: Project[] = [
     githubLink: "https://github.com/Tushar-exists/Kuber",
   },
   {
-    id: "5",
+    id: "7",
     title: "Smart Notes",
     description:
       "A note-taking app that cleans up rough writing and suggests a title. Built for an internship assignment at PocketClass.",
@@ -74,7 +96,7 @@ const projects: Project[] = [
     githubLink: "https://github.com/Tushar-exists/Pocket-Class",
   },
   {
-    id: "6",
+    id: "8",
     title: "NLP Toolkit",
     description:
       "Summarise, translate into 22 languages used in India, and ask questions about a document, on models that run on your own machine.",
