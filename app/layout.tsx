@@ -1,10 +1,9 @@
-// app/layout.tsx
 import "./globals.css";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { ThemeProvider } from "@/components/theme-provider";
 import { Analytics } from "@/components/analytics";
-import { Navbar } from "@/components/navbar"; // Make sure this import path is correct for your project
+import { Navbar } from "@/components/navbar";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -16,54 +15,16 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const title = "Tushar Kumar Bhushan · AI Engineer";
+const description =
+  "AI engineer building LLM agents, voice AI and the evals that keep them honest.";
+
 export const metadata: Metadata = {
-  title: "Tushar.dev", // Sets the browser tab title to "Tushar.dev"
-  description:
-    "Portfolio of Tushar K Bhushan - AI Engineer building LLM agents, voice AI and evals",
-  keywords: [
-    "Tushar Kumar",
-    "Tushar",
-    "Kumar",
-    "Portfolio",
-    "AI Engineer",
-    "LLM Agents",
-    "Voice AI",
-    "LLM Evals",
-    "Tushar.dev", // Added as a keyword
-  ],
-  openGraph: {
-    title: "Tushar K Bhushan - AI Engineer",
-    description:
-      "Portfolio of Tushar Kumar Bhushan - AI Engineer building LLM agents, voice AI and evals",
-    type: "website",
-    url: "https://tushar.dev", // Assuming your domain will be tushar.dev
-    siteName: "Tushar.dev", // Updated siteName
-    locale: "en_US",
-    images: [
-      {
-        url: "https://tushar.dev/og-image.png", // Updated URL
-        width: 1200,
-        height: 630,
-        alt: "Tushar Kumar Bhushan - AI Engineer",
-      },
-    ],
-  },
-  twitter: {
-    title: "Tushar K Bhushan - AI Engineer",
-    description:
-      "Portfolio of Tushar Kumar Bhushan - AI Engineer building LLM agents, voice AI and evals",
-    card: "summary_large_image",
-    site: "@TusharKumarBhushan",
-    creator: "@TusharKumarBhushan",
-    images: [
-      {
-        url: "https://tushar.dev/og-image.png", // Updated URL
-        width: 1200,
-        height: 630,
-        alt: "Tushar Kumar Bhushan - AI Engineer",
-      },
-    ],
-  },
+  metadataBase: new URL("https://tushar-kb-portfolio.vercel.app"),
+  title,
+  description,
+  openGraph: { title, description, type: "website", url: "/" },
+  twitter: { title, description, card: "summary_large_image" },
 };
 
 export default function RootLayout({
@@ -82,7 +43,6 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          {/* Ensure Navbar is imported and developerInitial is set to "T" here */}
           <Navbar developerInitial="T" />
           {children}
           <Analytics />

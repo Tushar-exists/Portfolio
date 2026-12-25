@@ -39,7 +39,7 @@ const experiences: Experience[] = [
       "Applied state-of-the-art NLP techniques to build practical tools that improved internal workflow efficiency.",
 
     ],
-    technologies: ["Generative AI", "Hugging Face", "TensorFlow", "Python",],
+    technologies: ["Generative AI", "Hugging Face", "PyTorch", "Python"],
   },
  
 ];

@@ -31,6 +31,17 @@ const projects: Project[] = [
   },
   {
     id: "2",
+    title: "Kavach",
+    description:
+      "A guard that sits between an AI agent and its LLM. It hides personal data before the model sees it, blocks attacks in English, Hindi and Hinglish, and logs the rule behind every decision.",
+    imageUrl: "/kavach.png",
+    Image: "",
+    tags: ["Python", "FastAPI", "scikit-learn", "LLM security"],
+    link: "",
+    githubLink: "https://github.com/Tushar-exists/Kavach",
+  },
+  {
+    id: "3",
     title: "FaffChat",
     description:
       "Real-time chat you can search by meaning. Messages become embeddings in Postgres, so a search finds the right one even when no words match.",
@@ -41,7 +52,7 @@ const projects: Project[] = [
     githubLink: "https://github.com/Tushar-exists/FaffChat",
   },
   {
-    id: "3",
+    id: "4",
     title: "Kuber",
     description:
       "A personal finance app that reads your receipts, watches your budget and emails you before you overspend.",
@@ -52,7 +63,7 @@ const projects: Project[] = [
     githubLink: "https://github.com/Tushar-exists/Kuber",
   },
   {
-    id: "4",
+    id: "5",
     title: "Smart Notes",
     description:
       "A note-taking app that cleans up rough writing and suggests a title. Built for an internship assignment at PocketClass.",
@@ -63,10 +74,10 @@ const projects: Project[] = [
     githubLink: "https://github.com/Tushar-exists/Pocket-Class",
   },
   {
-    id: "5",
+    id: "6",
     title: "NLP Toolkit",
     description:
-      "Summarise, translate into 24 languages of India, and ask questions about a document, on models that run on your own machine.",
+      "Summarise, translate into 22 languages used in India, and ask questions about a document, on models that run on your own machine.",
     imageUrl: "/next1.png",
     Image: "",
     tags: ["Python", "PyTorch", "Transformers", "Gradio"],

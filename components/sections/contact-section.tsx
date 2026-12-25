@@ -68,10 +68,10 @@ export function ContactSection() {
           </h4>
 
           <a
-            href="mailto:tushar.works09@gmail.com"
+            href="mailto:tusharkb.works@gmail.com"
             className="inline-flex items-center gap-2 px-4 py-2 rounded-sm bg-gray-100 dark:bg-[#191a1a] text-[#08090a] dark:text-slate-200 hover:bg-gray-200 dark:hover:bg-gray-500/10 transition-colors"
           >
-            tushar.works09@gmail.com
+            tusharkb.works@gmail.com
             <Mail className="w-4 h-4 mt-1" color="#2563EB" />
           </a>
 
@@ -82,10 +82,6 @@ export function ContactSection() {
               </SocialIcon>
             ))}
           </div>
-
-          <p className="inline-block px-4 py-2 text-sm text-[#737373] dark:text-[#A1A1AA] bg-gray-50 dark:bg-[#141414] rounded-sm">
-            💬 I typically respond within 30 Minutes!
-          </p>
         </div>
       </SpotlightCard>
 
